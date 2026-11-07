@@ -1,10 +1,9 @@
 package ro.stefan.workoutjournal;
 
+import jakarta.validation.Valid;
+import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 import org.springframework.http.HttpStatus;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.RestController;
-import org.springframework.web.bind.annotation.GetMapping;
 
 import java.util.List;
 @RestController
@@ -27,5 +26,10 @@ public class ExerciseController {
            );
        }
        else return result;
+    }
+    @PostMapping("/api/exercises")
+    @ResponseStatus(HttpStatus.CREATED)
+    public Exercise createExercise(@Valid @RequestBody CreateExerciseRequest request){
+            return exerciseService.createExercise(request.name());
     }
 }

@@ -11,6 +11,10 @@ public class Exercise{
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    public Exercise(String name){
+        this.name = name;
+    }
+
     public Exercise(String name, Long id){
         this.name = name;
         this.id = id;

@@ -11,12 +11,11 @@ public class ExerciseService {
         return exerciseRepository.findAll();
     }
     public Exercise getExerciseById(Long id) {
-        List<Exercise> exercises = getExercises();
-        for (Exercise exercise : exercises) {
-            if (id.equals(exercise.getId())) {
-                return exercise;
-            }
-        }
-       return null;
+        return exerciseRepository.findById(id).orElse(null);
+    }
+
+    public Exercise createExercise(String name){
+        Exercise exercise = new Exercise(name);
+        return exerciseRepository.save(exercise);
     }
 }
