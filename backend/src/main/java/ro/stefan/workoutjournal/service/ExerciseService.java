@@ -1,5 +1,8 @@
-package ro.stefan.workoutjournal;
+package ro.stefan.workoutjournal.service;
 import org.springframework.stereotype.Service;
+import ro.stefan.workoutjournal.model.Exercise;
+import ro.stefan.workoutjournal.repository.ExerciseRepository;
+
 import java.util.List;
 @Service
 public class ExerciseService {

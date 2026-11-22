@@ -1,4 +1,4 @@
-package ro.stefan.workoutjournal;
+package ro.stefan.workoutjournal.model;
 
 import jakarta.persistence.*;
 
