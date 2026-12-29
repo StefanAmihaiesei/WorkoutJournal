@@ -12,11 +12,18 @@ public class Routine {
     @Column(nullable = false, length = 100)
     private String name;
 
-    protected Routine() {
+    @Column(name = "owner_id")
+    private Long ownerId;
+
+    protected Routine() {}
+
+    public Routine(String name, Long ownerId) {
+        this.name = name.strip();
+        this.ownerId = ownerId;
     }
 
-    public Routine(String name) {
-        this.name = name;
+    public void rename(String name) {
+        this.name = name.strip();
     }
 
     public Long getId() {

@@ -3,29 +3,29 @@ package ro.stefan.workoutjournal.model;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name ="exercises")
-public class Exercise{
+@Table(name = "exercises")
+public class Exercise {
     @Column(nullable = false, length = 100)
     private String name;
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    public Exercise(String name){
-        this.name = name;
+    @Column(name = "owner_id")
+    private Long ownerId;
+
+    public Exercise(String name, Long ownerId) {
+        this.name = name.strip();
+        this.ownerId = ownerId;
     }
 
-    public Exercise(String name, Long id){
-        this.name = name;
-        this.id = id;
-    }
-    protected Exercise(){
+    protected Exercise() {
     }
 
-    public String getName(){
+    public String getName() {
         return name;
     }
-    public Long getId(){
+    public Long getId() {
         return id;
     }
 

@@ -1,0 +1,282 @@
+Bench Press|Piept|împins la piept din culcat cu bara flat barbell bench press
+Leg Press|Cvadricepși|presă picioare
+Squat|Cvadricepși|genuflexiuni cu bara back squat
+Deadlift|Spate|îndreptări clasice conventional barbell
+Ramat|Spate|row
+Incline Dumbbell Press|Piept|împins cu gantere înclinat bench
+Triceps Pushdown|Triceps|extensii scripete cablu pressdown
+Pull-up|Spate|tracțiuni priză largă pullup
+Shoulder Press|Umeri|împins deasupra capului overhead
+Biceps Curl|Biceps|flexii brațe
+Incline Bench Press|Piept|împins înclinat cu bara barbell
+Decline Bench Press|Piept|împins declinat cu bara
+Dumbbell Bench Press|Piept|împins orizontal cu gantere flat
+Decline Dumbbell Press|Piept|împins declinat cu gantere
+Dumbbell Floor Press|Piept|împins de pe podea cu gantere
+Barbell Floor Press|Piept|împins de pe podea cu bara
+Smith Machine Bench Press|Piept|împins la cadru ghidat
+Smith Machine Incline Bench Press|Piept|împins înclinat la cadru ghidat
+Machine Chest Press|Piept|împins aparat presă
+Incline Machine Chest Press|Piept|împins înclinat aparat
+Plate-Loaded Chest Press|Piept|hammer strength aparat discuri
+Cable Chest Press|Piept|împins la cabluri
+Dumbbell Fly|Piept|fluturări gantere flyes
+Incline Dumbbell Fly|Piept|fluturări înclinat gantere
+Pec Deck|Piept|fluturări aparat butterfly machine chest fly
+Cable Fly|Piept|fluturări cabluri scripete crossover
+Low to High Cable Fly|Piept|fluturări cabluri de jos
+High to Low Cable Fly|Piept|fluturări cabluri de sus
+Dumbbell Squeeze Press|Piept|hex press gantere
+Svend Press|Piept|împins cu disc
+Push-up|Piept|flotări pushup
+Incline Push-up|Piept|flotări înclinate
+Decline Push-up|Piept|flotări declinate
+Wide Push-up|Piept|flotări largi
+Weighted Push-up|Piept|flotări cu greutate
+Knee Push-up|Piept|flotări pe genunchi
+Archer Push-up|Piept|flotări arcaș
+Chest Dip|Piept|flotări la paralele dips
+Weighted Dip|Piept|paralele cu greutate dips
+Ring Dip|Piept|paralele inele dips
+Chin-up|Spate|tracțiuni supinație chinup
+Neutral Grip Pull-up|Spate|tracțiuni priză neutră
+Weighted Pull-up|Spate|tracțiuni cu greutate
+Weighted Chin-up|Spate|tracțiuni supinație cu greutate
+Assisted Pull-up|Spate|tracțiuni asistate aparat
+Band Assisted Pull-up|Spate|tracțiuni cu bandă
+Scapular Pull-up|Spate|tracțiuni scapulare
+Lat Pulldown|Spate|tracțiuni la helcometru scripete lat pull down
+Wide Grip Lat Pulldown|Spate|helcometru priză largă
+Close Grip Lat Pulldown|Spate|helcometru priză îngustă v bar
+Neutral Grip Lat Pulldown|Spate|helcometru priză neutră
+Reverse Grip Lat Pulldown|Spate|helcometru supinație
+Single Arm Lat Pulldown|Spate|helcometru unilateral
+Straight Arm Pulldown|Spate|pullover cablu scripete brațe întinse
+Machine Lat Pulldown|Spate|tracțiuni aparat hammer strength
+Barbell Row|Spate|ramat aplecat cu bara bent over row
+Pendlay Row|Spate|ramat pendlay
+Yates Row|Spate|ramat priză inversă
+T-Bar Row|Spate|ramat bara t landmine
+Chest Supported T-Bar Row|Spate|ramat t bar suport
+Meadows Row|Spate|ramat unilateral landmine
+One Arm Dumbbell Row|Spate|ramat cu gantera unilateral single arm
+Bent Over Dumbbell Row|Spate|ramat cu gantere din aplecat
+Chest Supported Dumbbell Row|Spate|ramat gantere bancă înclinată
+Seal Row|Spate|ramat bancă orizontală
+Seated Cable Row|Spate|ramat din șezut scripete cablu
+Wide Grip Cable Row|Spate|ramat priză largă scripete
+Single Arm Cable Row|Spate|ramat unilateral cablu
+Machine Row|Spate|ramat aparat
+High Row Machine|Spate|ramat aparat de sus hammer strength
+Low Row Machine|Spate|ramat aparat de jos hammer strength
+Smith Machine Row|Spate|ramat cadru ghidat
+Inverted Row|Spate|ramat invers australian pull up
+TRX Row|Spate|ramat suspensie
+Renegade Row|Spate|ramat din planșă
+Dumbbell Pullover|Spate|pullover ganteră
+Machine Pullover|Spate|pullover aparat
+Rack Pull|Spate|îndreptări parțiale
+Back Extension|Spate|hiperextensii lombari hyperextension
+Reverse Hyperextension|Spate|hiperextensii inverse
+Barbell Shrug|Trapez|ridicări umeri cu bara
+Dumbbell Shrug|Trapez|ridicări umeri cu gantere
+Cable Shrug|Trapez|ridicări umeri la scripete
+Smith Machine Shrug|Trapez|ridicări umeri la cadru
+Overhead Press|Umeri|military press ohp împins cu bara din picioare
+Seated Barbell Shoulder Press|Umeri|împins bara șezut
+Seated Dumbbell Shoulder Press|Umeri|împins gantere șezut
+Standing Dumbbell Shoulder Press|Umeri|împins gantere picioare
+Arnold Press|Umeri|împins arnold
+Machine Shoulder Press|Umeri|împins aparat
+Smith Machine Shoulder Press|Umeri|împins cadru ghidat
+Landmine Press|Umeri|împins unilateral
+Push Press|Umeri|împins cu elan
+Z Press|Umeri|împins din șezut pe podea
+Dumbbell Lateral Raise|Umeri|ridicări laterale fluturări gantere
+Seated Lateral Raise|Umeri|ridicări laterale șezut
+Cable Lateral Raise|Umeri|ridicări laterale la cablu scripete
+Machine Lateral Raise|Umeri|ridicări laterale aparat
+Leaning Lateral Raise|Umeri|ridicări laterale înclinat
+Dumbbell Front Raise|Umeri|ridicări frontale gantere
+Cable Front Raise|Umeri|ridicări frontale scripete
+Plate Front Raise|Umeri|ridicări frontale disc
+Barbell Front Raise|Umeri|ridicări frontale bara
+Reverse Pec Deck|Umeri|fluturări inverse aparat deltoid posterior rear delt fly
+Rear Delt Dumbbell Fly|Umeri|fluturări inverse gantere posterior
+Reverse Cable Fly|Umeri|fluturări inverse cabluri posterior
+Face Pull|Umeri|trageri la față frânghie scripete
+Band Pull-Apart|Umeri|bandă elastică
+Barbell Upright Row|Umeri|ramat vertical tras la bărbie bara
+Cable Upright Row|Umeri|ramat vertical la cablu
+Dumbbell Upright Row|Umeri|ramat vertical cu gantere
+Cable External Rotation|Umeri|rotații externe scripete
+Cable Internal Rotation|Umeri|rotații interne scripete
+Pike Push-up|Umeri|flotări pike
+Handstand Push-up|Umeri|flotări în mâini
+Barbell Curl|Biceps|flexii bara dreaptă
+EZ Bar Curl|Biceps|flexii bara z
+Dumbbell Curl|Biceps|flexii gantere
+Alternating Dumbbell Curl|Biceps|flexii alternative gantere
+Seated Dumbbell Curl|Biceps|flexii gantere șezut
+Incline Dumbbell Curl|Biceps|flexii gantere bancă înclinată
+Hammer Curl|Biceps|flexii ciocan gantere
+Cross Body Hammer Curl|Biceps|flexii ciocan încrucișate
+Rope Hammer Curl|Biceps|flexii ciocan frânghie scripete
+Concentration Curl|Biceps|flexii concentrate
+Preacher Curl|Biceps|flexii banca scott
+EZ Bar Preacher Curl|Biceps|flexii banca scott bara z
+Dumbbell Preacher Curl|Biceps|flexii banca scott ganteră
+Machine Preacher Curl|Biceps|flexii scott aparat
+Cable Preacher Curl|Biceps|flexii scott cablu
+Spider Curl|Biceps|flexii păianjen
+Cable Curl|Biceps|flexii la cablu scripete
+Bayesian Cable Curl|Biceps|flexii bayesian la cablu
+High Cable Curl|Biceps|flexii duble scripete sus
+Machine Biceps Curl|Biceps|flexii aparat
+Drag Curl|Biceps|flexii bara
+Zottman Curl|Biceps|flexii zottman
+Reverse Curl|Antebrațe|flexii inverse pronație
+Wrist Curl|Antebrațe|flexii încheieturi
+Reverse Wrist Curl|Antebrațe|extensii încheieturi
+Cable Wrist Curl|Antebrațe|flexii încheieturi scripete
+Hand Gripper|Antebrațe|grip strângeri
+Rope Triceps Pushdown|Triceps|extensii frânghie scripete
+Straight Bar Pushdown|Triceps|extensii bara dreaptă scripete
+V-Bar Pushdown|Triceps|extensii bara v scripete
+Reverse Grip Pushdown|Triceps|extensii priză inversă cablu
+Single Arm Pushdown|Triceps|extensii unilaterale cablu
+Overhead Cable Triceps Extension|Triceps|extensii deasupra capului scripete
+Overhead Dumbbell Triceps Extension|Triceps|extensii deasupra capului ganteră
+Single Arm Overhead Extension|Triceps|extensii unilaterale deasupra capului
+EZ Bar Skull Crusher|Triceps|extensii din culcat bara z french press
+Dumbbell Skull Crusher|Triceps|extensii din culcat gantere
+Barbell Skull Crusher|Triceps|extensii din culcat bara dreaptă
+Close Grip Bench Press|Triceps|împins la piept priză îngustă
+JM Press|Triceps|împins jm
+Dumbbell Kickback|Triceps|extensii înapoi cu gantera
+Cable Triceps Kickback|Triceps|extensii înapoi scripete
+Machine Triceps Extension|Triceps|extensii aparat
+Machine Dip|Triceps|paralele aparat dips
+Triceps Dip|Triceps|flotări paralele dips
+Assisted Dip|Triceps|paralele asistate dips
+Bench Dip|Triceps|flotări la bancă
+Diamond Push-up|Triceps|flotări diamant
+Front Squat|Cvadricepși|genuflexiuni frontale
+High Bar Squat|Cvadricepși|genuflexiuni bara sus
+Low Bar Squat|Cvadricepși|genuflexiuni bara jos
+Paused Squat|Cvadricepși|genuflexiuni cu pauză
+Box Squat|Cvadricepși|genuflexiuni la cutie
+Goblet Squat|Cvadricepși|genuflexiuni ganteră kettlebell
+Hack Squat|Cvadricepși|genuflexiuni aparat hack
+Pendulum Squat|Cvadricepși|genuflexiuni pendul
+Belt Squat|Cvadricepși|genuflexiuni centură
+Smith Machine Squat|Cvadricepși|genuflexiuni ghidate
+Bulgarian Split Squat|Cvadricepși|genuflexiuni bulgărești fandări
+Split Squat|Cvadricepși|fandări pe loc
+Smith Machine Bulgarian Split Squat|Cvadricepși|fandări bulgărești ghidate
+Dumbbell Squat|Cvadricepși|genuflexiuni gantere
+Sumo Squat|Fesieri|genuflexiuni sumo
+Bodyweight Squat|Cvadricepși|genuflexiuni libere air squat
+Pistol Squat|Cvadricepși|genuflexiuni un picior
+Sissy Squat|Cvadricepși|genuflexiuni sissy
+Jump Squat|Cvadricepși|genuflexiuni sărituri
+Zercher Squat|Cvadricepși|genuflexiuni zercher
+Landmine Squat|Cvadricepși|genuflexiuni landmine
+Leg Extension|Cvadricepși|extensii picioare aparat
+Single Leg Extension|Cvadricepși|extensii unilaterale picioare
+45 Degree Leg Press|Cvadricepși|presă picioare înclinată 45
+Horizontal Leg Press|Cvadricepși|presă picioare orizontală
+Single Leg Press|Cvadricepși|presă un picior unilateral
+Vertical Leg Press|Cvadricepși|presă picioare verticală
+Walking Lunge|Cvadricepși|fandări mers
+Reverse Lunge|Fesieri|fandări înapoi
+Forward Lunge|Cvadricepși|fandări înainte
+Lateral Lunge|Adductori|fandări laterale
+Curtsy Lunge|Fesieri|fandări încrucișate
+Dumbbell Lunge|Cvadricepși|fandări gantere
+Barbell Lunge|Cvadricepși|fandări bara
+Step-up|Fesieri|urcări pe bancă
+Dumbbell Step-up|Fesieri|urcări bancă gantere
+Romanian Deadlift|Femurali|îndreptări românești rdl bara
+Dumbbell Romanian Deadlift|Femurali|îndreptări românești gantere rdl
+Single Leg Romanian Deadlift|Femurali|îndreptări românești unilateral rdl
+Smith Machine Romanian Deadlift|Femurali|îndreptări românești cadru rdl
+Stiff Leg Deadlift|Femurali|îndreptări picioare drepte
+Sumo Deadlift|Fesieri|îndreptări sumo
+Trap Bar Deadlift|Fesieri|îndreptări hex bar
+Deficit Deadlift|Spate|îndreptări deficit
+Good Morning|Femurali|aplecări bara
+Seated Leg Curl|Femurali|flexii picioare șezut aparat
+Lying Leg Curl|Femurali|flexii picioare culcat aparat
+Standing Leg Curl|Femurali|flexii picioare în picioare aparat
+Single Leg Curl|Femurali|flexii picioare unilateral
+Nordic Hamstring Curl|Femurali|flexii nordice
+Glute Ham Raise|Femurali|ghr
+Stability Ball Leg Curl|Femurali|flexii minge
+Barbell Hip Thrust|Fesieri|ridicări bazin bara glute
+Machine Hip Thrust|Fesieri|ridicări bazin aparat glute drive
+Smith Machine Hip Thrust|Fesieri|ridicări bazin cadru
+Dumbbell Hip Thrust|Fesieri|ridicări bazin ganteră
+Single Leg Hip Thrust|Fesieri|ridicări bazin unilateral
+Glute Bridge|Fesieri|podul ridicări bazin
+Barbell Glute Bridge|Fesieri|podul cu bara
+Single Leg Glute Bridge|Fesieri|podul unilateral
+Cable Pull Through|Fesieri|scripete frânghie
+Cable Glute Kickback|Fesieri|extensii șold scripete
+Machine Glute Kickback|Fesieri|extensii șold aparat
+Hip Abduction Machine|Fesieri|abducții aparat abductori
+Cable Hip Abduction|Fesieri|abducții scripete
+Hip Adduction Machine|Adductori|adducții aparat interior coapse
+Cable Hip Adduction|Adductori|adducții scripete
+Donkey Kick|Fesieri|extensii șold
+Fire Hydrant|Fesieri|abducții șold
+Frog Pump|Fesieri|ridicări bazin
+Standing Calf Raise|Gambe|ridicări pe vârfuri picioare
+Seated Calf Raise|Gambe|ridicări pe vârfuri șezut
+Leg Press Calf Raise|Gambe|ridicări pe vârfuri presă
+Single Leg Calf Raise|Gambe|ridicări pe vârfuri unilateral
+Smith Machine Calf Raise|Gambe|ridicări pe vârfuri cadru
+Donkey Calf Raise|Gambe|ridicări pe vârfuri donkey
+Tibialis Raise|Gambe|ridicări tibial
+Crunch|Abdomen|abdomene scurte
+Cable Crunch|Abdomen|abdomene la scripete cablu
+Machine Crunch|Abdomen|abdomene aparat
+Reverse Crunch|Abdomen|abdomene inverse
+Bicycle Crunch|Abdomen|abdomene bicicletă
+Decline Crunch|Abdomen|abdomene bancă declinată
+Sit-up|Abdomen|abdomene
+Weighted Sit-up|Abdomen|abdomene cu disc
+Decline Sit-up|Abdomen|abdomene bancă declinată
+Hanging Leg Raise|Abdomen|ridicări picioare din atârnat
+Hanging Knee Raise|Abdomen|ridicări genunchi din atârnat
+Lying Leg Raise|Abdomen|ridicări picioare din culcat
+Captain's Chair Knee Raise|Abdomen|ridicări genunchi la paralele
+Ab Wheel Rollout|Abdomen|roată abdomene
+Russian Twist|Abdomen|rotații trunchi
+Cable Woodchopper|Abdomen|rotații cablu
+Pallof Press|Abdomen|antirotație
+Dumbbell Side Bend|Abdomen|aplecări laterale
+Dead Bug|Abdomen|core
+Bird Dog|Abdomen|core
+V-up|Abdomen|bricege
+Mountain Climber|Abdomen|alergare planșă
+Toes to Bar|Abdomen|ridicări picioare la bară
+Plank Shoulder Tap|Abdomen|planșă atingeri umeri
+Kettlebell Swing|Full body|balans kettlebell
+Kettlebell Clean|Full body|kettlebell
+Kettlebell Snatch|Full body|smuls kettlebell
+Turkish Get-up|Full body|ridicări turcești
+Power Clean|Full body|pus la piept
+Hang Clean|Full body|pus la piept din atârnat
+Clean and Jerk|Full body|aruncat haltere
+Snatch|Full body|smuls haltere
+Power Snatch|Full body|smuls în forță
+Thruster|Full body|genuflexiuni împins
+Dumbbell Thruster|Full body|genuflexiuni împins gantere
+Burpee|Full body|burpees
+Box Jump|Full body|sărituri pe cutie
+Jumping Jack|Full body|sărituri
+Muscle-up|Full body|tracțiuni muscle up
+Battle Rope Slam|Full body|frânghii
+Medicine Ball Slam|Full body|minge medicinală
+Wall Ball|Full body|minge perete

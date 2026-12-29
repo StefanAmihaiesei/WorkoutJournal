@@ -1,38 +1,62 @@
 package ro.stefan.workoutjournal.controller;
 
-
 import jakarta.validation.Valid;
-import org.springframework.http.HttpStatus;
+import jakarta.validation.constraints.*;
+import java.util.List;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.server.ResponseStatusException;
 import ro.stefan.workoutjournal.dto.CreateRoutineRequest;
 import ro.stefan.workoutjournal.model.Routine;
 import ro.stefan.workoutjournal.service.RoutineService;
 
-import java.util.List;
+import static org.springframework.http.HttpStatus.CREATED;
+
 @RestController
+@RequestMapping("/api/routines")
 public class RoutineController {
-    private final RoutineService routineService;
-    public RoutineController(RoutineService routineService) {
-        this.routineService = routineService;
+    private final RoutineService routines;
+
+    public RoutineController(RoutineService routines) {
+        this.routines = routines;
     }
 
-    @GetMapping("/api/routines")
-    public List<Routine> getRoutines(){
-        return routineService.getRoutines();
+    @GetMapping
+    public List<Routine> list() {
+        return routines.getRoutines();
     }
-    @GetMapping("/api/routines/{id}")
-   public Routine getRoutineById(@PathVariable("id") Long id){
-        Routine result = routineService.getRoutineById(id);
-        if (result == null){
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Rutina nu exista!");
-        }
-        else
-            return result;
+
+    @GetMapping("/{id}")
+    public Routine get(@PathVariable long id) {
+        return routines.getRoutineById(id);
     }
-    @PostMapping("/api/routines")
-    @ResponseStatus(HttpStatus.CREATED)
-    public Routine createRoutine(@Valid @RequestBody CreateRoutineRequest request){
-        return routineService.createRoutine(request.name());
+
+    @PostMapping
+    @ResponseStatus(CREATED)
+    public Routine create(@Valid @RequestBody CreateRoutineRequest request) {
+        return routines.create(request.name(), request.exercises());
+    }
+
+    public record Plan(@NotBlank @Size(max=100) @Pattern(regexp="[^\\x00]*") String name,
+                       @NotNull @Size(max=100) List<@NotNull @Positive Long> exercises) {}
+    public record Addition(@Positive long exerciseId, @Positive @Max(100) int position) {}
+
+    @GetMapping("/{id}/exercises")
+    public List<Long> exercises(@PathVariable long id) {
+        return routines.exercises(id);
+    }
+
+    @PostMapping("/{id}/exercises")
+    @ResponseStatus(CREATED)
+    public void add(@PathVariable long id, @Valid @RequestBody Addition item) {
+        routines.add(id, item.exerciseId(), item.position());
+    }
+
+    @PutMapping("/{id}")
+    public void update(@PathVariable long id, @Valid @RequestBody Plan plan) {
+        routines.update(id, plan.name(), plan.exercises());
+    }
+
+    @DeleteMapping("/{id}")
+    public void delete(@PathVariable long id) {
+        routines.delete(id);
     }
 }
